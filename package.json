@@ -27,7 +27,7 @@
     },
     "dependencies": {
         "ts-node": "^8.10.2",
-        "yeoman-generator": "^5.0.0",
+        "yeoman-generator": "^10.3.1",
         "yosay": "^2.0.2"
     },
     "devDependencies": {
